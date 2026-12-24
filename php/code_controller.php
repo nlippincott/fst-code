@@ -2,7 +2,7 @@
 
 class code_controller extends FST\Controller {
 
-	public function init () {
+	public function init () : void {
 
 		// Determine file name
 		$fname = __DIR__ . '/../' . $this->args();
